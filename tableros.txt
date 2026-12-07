@@ -1,0 +1,106 @@
+# TABLEROS DE EJEMPLO
+# Formato: una linea con el nombre y debajo una linea por fila; blanco entre tableros.
+# Casillas: numero 0-8, x (mina) u o (vacia). Las lineas con # se ignoran.
+# Estos tableros se resuelven por completo, pero solo si la regla 5 usa tambien
+# el total de minas. Los tableros que genera el programa se anaden al final.
+
+# fuerte_1: 8x8, 11 minas.
+fuerte_1
+0 0 0 0 0 0 0 0
+1 1 1 1 1 0 0 0
+x 2 2 x 1 1 1 1
+2 x 4 3 2 1 x 1
+1 3 x x 3 2 2 1
+0 2 x x 3 x 1 0
+0 2 4 4 3 1 1 0
+0 1 x x 1 0 0 0
+
+# fuerte_2: 10x10, 17 minas.
+fuerte_2
+0 0 0 0 1 1 1 0 0 0
+0 1 2 2 2 x 1 0 0 0
+0 1 x x 3 2 2 1 1 1
+1 2 4 x 3 2 x 1 2 x
+1 x 3 3 x 3 2 2 3 x
+2 2 4 x 3 3 x 3 3 x
+1 x 3 x 2 2 x x 2 1
+1 1 2 1 1 1 2 2 1 0
+0 0 0 0 0 0 0 0 1 1
+0 0 0 0 0 0 0 0 1 x
+
+# fuerte_3: 12x12, 24 minas.
+fuerte_3
+0 1 1 1 0 0 0 0 0 1 x 1
+1 2 x 1 0 0 0 0 0 1 1 1
+x 2 2 2 1 0 0 0 0 0 1 1
+1 1 1 x 1 0 0 1 1 1 1 x
+2 3 4 3 2 0 0 1 x 1 1 1
+x x x x 2 1 1 3 2 3 1 1
+3 4 5 x 2 1 x 2 x 2 x 1
+1 x 3 2 1 2 2 3 1 2 2 2
+1 2 x 1 0 1 x 1 0 0 2 x
+1 3 2 2 1 2 2 1 0 0 3 x
+x 2 x 1 1 x 2 1 1 0 2 x
+1 2 1 1 1 1 2 x 1 0 1 1
+
+# fuerte_4: 14x14, 33 minas.
+fuerte_4
+0 0 1 x 1 0 0 0 0 0 0 0 1 1
+0 0 2 2 2 0 0 0 0 0 0 0 1 x
+0 0 1 x 1 0 0 0 0 0 0 0 1 1
+0 0 1 1 1 0 0 1 1 1 0 0 0 0
+0 0 0 0 0 0 0 1 x 1 1 1 2 1
+0 1 1 1 1 1 2 2 2 1 2 x 4 x
+1 2 x 1 2 x 3 x 1 1 3 x x 3
+x 2 2 2 3 x 4 2 1 2 x 5 x 2
+1 1 1 x 2 2 x 1 0 2 x 3 1 1
+0 0 1 1 2 2 2 1 1 2 2 2 1 1
+1 2 2 1 1 x 1 0 2 x 3 2 x 1
+2 x x 2 2 3 2 1 2 x 4 x 3 2
+2 x 3 3 x 4 x 2 1 2 x 4 x 2
+1 1 1 2 x 4 x 2 0 1 1 3 x 2
+
+# fuerte_5: 16x16, 41 minas.
+fuerte_5
+1 1 0 0 0 0 0 1 x 1 0 1 x 2 1 1
+x 2 1 1 0 1 1 2 1 1 0 1 2 3 x 1
+2 3 x 1 0 1 x 1 1 1 1 0 1 x 2 1
+x 3 1 2 1 3 2 2 2 x 2 0 1 2 2 1
+x 2 0 1 x 2 x 2 3 x 2 1 1 2 x 1
+1 1 1 2 2 2 1 2 x 2 1 1 x 2 1 1
+0 0 1 x 1 0 0 2 3 3 1 1 1 1 0 0
+0 0 1 1 1 0 0 2 x x 1 0 1 2 2 1
+0 0 0 0 0 1 1 4 x 4 1 0 1 x x 2
+0 1 2 2 2 2 x 3 x 2 0 0 1 3 4 x
+0 1 x x 2 x 2 3 2 2 0 0 0 1 x 2
+0 2 3 3 2 1 1 1 x 1 0 1 1 2 1 1
+0 1 x 1 0 0 0 2 2 2 0 1 x 1 0 0
+0 1 1 1 0 1 1 3 x 2 0 1 1 2 1 1
+1 1 0 1 2 3 x 3 x 2 0 0 1 2 x 2
+x 1 0 1 x x 2 2 1 1 0 0 1 x 3 x
+
+# fuerte_6: 16x16, 44 minas.
+fuerte_6
+0 0 0 1 1 1 0 0 0 1 x 1 0 0 1 x
+0 0 0 1 x 1 0 0 0 1 1 1 0 0 1 1
+0 0 1 2 2 1 0 1 1 1 0 0 0 0 0 0
+1 1 2 x 1 0 0 1 x 1 0 0 0 0 0 0
+1 x 2 1 2 1 2 3 3 2 1 2 2 1 0 0
+1 1 1 0 1 x 3 x x 2 2 x x 2 1 0
+0 0 0 0 1 1 3 x 4 x 2 2 4 x 3 1
+0 0 0 0 1 2 3 2 3 3 3 1 2 x x 2
+0 0 1 1 2 x x 1 1 x x 1 2 4 x 2
+1 2 2 x 3 4 4 2 1 2 2 1 2 x 5 3
+x 3 x 2 2 x x 2 1 0 0 0 2 x x x
+x 4 3 3 2 2 3 x 2 1 1 1 2 4 x 3
+1 2 x x 1 1 3 3 3 x 1 1 x 2 2 2
+0 1 2 2 2 2 x x 2 1 1 1 1 1 1 x
+0 0 0 0 1 x 3 3 2 2 1 1 0 0 2 2
+0 0 0 0 1 1 1 1 x 2 x 1 0 0 1 x
+
+
+generado_1
+0 1 1 1
+1 2 x 1
+1 x 2 1
+1 1 1 0
